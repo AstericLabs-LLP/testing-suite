@@ -1,0 +1,18 @@
+{
+  "name": "cypress",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cypress run",
+    "test:e2e": "cypress run --spec 'e2e/web/**/*.cy.ts'",
+    "test:api": "cypress run --spec 'e2e/api/**/*.cy.ts'",
+    "test:headed": "cypress run --headed",
+    "open": "cypress open",
+    "open:e2e": "cypress open --e2e"
+  },
+  "devDependencies": {
+    "cypress": "^13.12.0",
+    "@types/node": "^20.14.2",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.4.5"
+  }
+}

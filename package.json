@@ -1,0 +1,26 @@
+{
+  "name": "testing-suite",
+  "version": "1.0.0",
+  "description": "Production-ready test suite: Playwright + Cypress + Selenium + Appium with TypeScript, POM & API testing",
+  "private": true,
+  "workspaces": ["playwright", "cypress", "selenium", "appium"],
+  "scripts": {
+    "test:playwright": "npm run test --workspace=playwright",
+    "test:playwright:e2e": "npm run test:e2e --workspace=playwright",
+    "test:playwright:api": "npm run test:api --workspace=playwright",
+    "test:playwright:ui": "npm run test:ui --workspace=playwright",
+    "test:cypress": "npm run test --workspace=cypress",
+    "test:cypress:open": "npm run open --workspace=cypress",
+    "test:selenium": "npm run test --workspace=selenium",
+    "test:appium": "npm run test --workspace=appium",
+    "test:all": "npm run test:playwright && npm run test:cypress && npm run test:selenium",
+    "lint": "eslint . --ext .ts",
+    "type-check": "tsc --noEmit --project tsconfig.base.json"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.13.0",
+    "@typescript-eslint/parser": "^7.13.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.4.5"
+  }
+}
